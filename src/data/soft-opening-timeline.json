@@ -1,0 +1,235 @@
+{
+  "projectName": "Soft Opening Timeline",
+  "softOpeningDate": "26/02/2026",
+  "categories": [
+    {
+      "name": "MANAGER",
+      "tasks": [
+        {
+          "id": "m1",
+          "phase": "Khởi động",
+          "task": "Kick off Email",
+          "owner": "NSO Lead",
+          "start": "30/08/2025",
+          "end": "30/08/2025",
+          "durationDays": 1,
+          "networkday": 0,
+          "note": "Kick-off b4 min 6 months from SO",
+          "color": "#3B82F6"
+        },
+        {
+          "id": "m2",
+          "phase": "Khởi động",
+          "task": "Preparing",
+          "owner": "TA Team",
+          "start": "30/08/2025",
+          "end": "03/09/2025",
+          "durationDays": 5,
+          "networkday": 3,
+          "note": "",
+          "color": "#8B5CF6"
+        },
+        {
+          "id": "m3",
+          "phase": "Khởi động",
+          "task": "Job Ads",
+          "owner": "TA Team",
+          "start": "03/09/2025",
+          "end": "13/09/2025",
+          "durationDays": 10,
+          "networkday": 8,
+          "note": "",
+          "color": "#F59E0B"
+        },
+        {
+          "id": "m4",
+          "phase": "Interview",
+          "task": "Interview",
+          "owner": "TA Team + OC",
+          "start": "14/09/2025",
+          "end": "16/09/2025",
+          "durationDays": 3,
+          "networkday": 2,
+          "note": "",
+          "color": "#10B981"
+        },
+        {
+          "id": "m5",
+          "phase": "Onboard",
+          "task": "Prepare for onboarding",
+          "owner": "TA + OC + RGM",
+          "start": "16/09/2025",
+          "end": "16/10/2025",
+          "durationDays": 30,
+          "networkday": 23,
+          "note": "",
+          "color": "#EF4444"
+        },
+        {
+          "id": "m6",
+          "phase": "Onboard",
+          "task": "Onboard ESM",
+          "owner": "OC + RGM",
+          "start": "29/10/2025",
+          "end": "26/02/2026",
+          "durationDays": null,
+          "networkday": null,
+          "note": "Onboard at latest",
+          "color": "#06B6D4"
+        }
+      ]
+    },
+    {
+      "name": "CREW",
+      "tasks": [
+        {
+          "id": "c1",
+          "phase": "Khởi động",
+          "task": "Kick off Email",
+          "owner": "NSO Lead",
+          "start": "28/11/2025",
+          "end": "28/11/2025",
+          "durationDays": 1,
+          "networkday": 1,
+          "note": "Kick-off b4 3 months from SO for cr",
+          "color": "#3B82F6"
+        },
+        {
+          "id": "c2",
+          "phase": "Khởi động",
+          "task": "Preparing",
+          "owner": "TA Team",
+          "start": "28/11/2025",
+          "end": "02/12/2025",
+          "durationDays": 5,
+          "networkday": 3,
+          "note": "",
+          "color": "#8B5CF6"
+        },
+        {
+          "id": "c3",
+          "phase": "Khởi động",
+          "task": "Job Ads",
+          "owner": "TA Team",
+          "start": "02/12/2025",
+          "end": "12/12/2025",
+          "durationDays": 10,
+          "networkday": 9,
+          "note": "",
+          "color": "#F59E0B"
+        },
+        {
+          "id": "c4",
+          "phase": "Interview",
+          "task": "Interview Full-time (1st batch)",
+          "owner": "NSO Lead + RGM",
+          "start": "13/12/2025",
+          "end": "15/12/2025",
+          "durationDays": 3,
+          "networkday": 1,
+          "note": "",
+          "color": "#10B981"
+        },
+        {
+          "id": "c5",
+          "phase": "Interview",
+          "task": "Interview Full-time (2nd batch if any)",
+          "owner": "NSO Lead + RGM",
+          "start": "16/12/2025",
+          "end": "18/12/2025",
+          "durationDays": 3,
+          "networkday": 3,
+          "note": "",
+          "color": "#22C55E"
+        },
+        {
+          "id": "c6",
+          "phase": "Onboard",
+          "task": "Preparing for onboarding",
+          "owner": "NSO Lead + RGM",
+          "start": "19/12/2025",
+          "end": "24/12/2025",
+          "durationDays": 5,
+          "networkday": 4,
+          "note": "PV max 3 đợt",
+          "color": "#EF4444"
+        },
+        {
+          "id": "c7",
+          "phase": "Onboard",
+          "task": "Onboard Full-time",
+          "owner": "TA + NSO Lead + RGM",
+          "start": "27/01/2026",
+          "end": "27/01/2026",
+          "durationDays": 1,
+          "networkday": 1,
+          "note": "Onboard at latest",
+          "color": "#06B6D4"
+        },
+        {
+          "id": "c8",
+          "phase": "Khởi động",
+          "task": "Job Ads refresh (PT)",
+          "owner": "TA Team",
+          "start": "27/01/2026",
+          "end": "02/02/2026",
+          "durationDays": null,
+          "networkday": null,
+          "note": "",
+          "color": "#F97316"
+        },
+        {
+          "id": "c9",
+          "phase": "Interview",
+          "task": "Interview Part-time",
+          "owner": "NSO Lead + RGM",
+          "start": "03/02/2026",
+          "end": "07/02/2026",
+          "durationDays": 5,
+          "networkday": 4,
+          "note": "",
+          "color": "#A855F7"
+        },
+        {
+          "id": "c10",
+          "phase": "Onboard",
+          "task": "Preparing for onboarding",
+          "owner": "NSO Lead + RGM",
+          "start": "07/02/2026",
+          "end": "12/02/2026",
+          "durationDays": 5,
+          "networkday": 4,
+          "note": "",
+          "color": "#EC4899"
+        },
+        {
+          "id": "c11",
+          "phase": "Onboard",
+          "task": "Onboard Part-time",
+          "owner": "NSO Lead + RGM",
+          "start": "12/02/2026",
+          "end": "12/02/2026",
+          "durationDays": 1,
+          "networkday": 1,
+          "note": "Onboard at latest",
+          "color": "#14B8A6"
+        }
+      ]
+    }
+  ],
+  "phaseColors": {
+    "Khởi động": "#3B82F6",
+    "Interview": "#10B981",
+    "Onboard": "#EF4444"
+  },
+  "abbreviations": {
+    "NSO": "New Store Opening",
+    "TA": "Talent Acquisition",
+    "OC": "Operations",
+    "RGM": "Restaurant General Manager",
+    "ESM": "External Store Manager",
+    "PT": "Part-time",
+    "SO": "Soft Opening",
+    "PV": "Phỏng vấn (Interview)"
+  }
+}

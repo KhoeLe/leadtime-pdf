@@ -1,0 +1,77 @@
+{
+  "projectName": "Software Development Lead Time",
+  "generatedDate": "2026-01-14",
+  "stages": [
+    {
+      "id": "1",
+      "name": "Coding",
+      "days": 2,
+      "color": "#3B82F6",
+      "category": "development"
+    },
+    {
+      "id": "2",
+      "name": "Code Review",
+      "days": 2,
+      "color": "#8B5CF6",
+      "category": "review"
+    },
+    {
+      "id": "3",
+      "name": "Waiting for QA",
+      "days": 3,
+      "color": "#F59E0B",
+      "category": "waiting"
+    },
+    {
+      "id": "4",
+      "name": "QA",
+      "days": 2,
+      "color": "#10B981",
+      "category": "testing"
+    },
+    {
+      "id": "5",
+      "name": "Waiting for Deployment",
+      "days": 5,
+      "color": "#EF4444",
+      "category": "waiting"
+    },
+    {
+      "id": "6",
+      "name": "Deployment",
+      "days": 1,
+      "color": "#06B6D4",
+      "category": "deployment"
+    }
+  ],
+  "summary": {
+    "totalDays": 15,
+    "totalWaitingDays": 8,
+    "totalActiveDays": 7,
+    "waitingPercentage": 53.33,
+    "activePercentage": 46.67
+  },
+  "breakdown": {
+    "development": {
+      "days": 2,
+      "percentage": 13.33
+    },
+    "review": {
+      "days": 2,
+      "percentage": 13.33
+    },
+    "waiting": {
+      "days": 8,
+      "percentage": 53.33
+    },
+    "testing": {
+      "days": 2,
+      "percentage": 13.33
+    },
+    "deployment": {
+      "days": 1,
+      "percentage": 6.67
+    }
+  }
+}
